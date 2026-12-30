@@ -12,13 +12,13 @@ import { INITIAL_EVENTS, INITIAL_MEDIA, INITIAL_SERMONS } from '../data/mockData
 import { extractYouTubeId, getYouTubeThumbnailUrl } from '../utils/youtube';
 
 const KEYS = {
-  sermons: 'jnc_sermons_v2',
-  events: 'jnc_events_v2',
-  media: 'jnc_media_v2',
-  rsvps: 'jnc_rsvps_v2',
-  visits: 'jnc_visits_v2',
-  contacts: 'jnc_contacts_v2',
-  giving: 'jnc_giving_v2',
+  sermons: 'jnc_sermons_v4',
+  events: 'jnc_events_v4',
+  media: 'jnc_media_v4',
+  rsvps: 'jnc_rsvps_v4',
+  visits: 'jnc_visits_v4',
+  contacts: 'jnc_contacts_v4',
+  giving: 'jnc_giving_v4',
 };
 
 function loadJson<T>(key: string, fallback: T): T {
@@ -168,7 +168,7 @@ export const ChurchProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       const newSermon: Sermon = {
         id: `sermon-user-${Date.now()}`,
         title: input.title.trim(),
-        speaker: input.speaker.trim() || 'Rev. Samuel Mwangi',
+        speaker: input.speaker.trim() || 'Rev. Samuel Mukubi',
         speakerRole: 'Guest / Church Leader',
         series: input.series.trim() || 'Standalone Message',
         topic: input.topic.trim() || 'Faith & Courage',

@@ -63,7 +63,7 @@ export const INITIAL_SERMONS: Sermon[] = [
   {
     id: 'sermon-1',
     title: 'Thy Kingdom Come: Kairos Within Chronos',
-    speaker: 'Rev. Samuel Mwangi',
+    speaker: 'Rev. Samuel Mukubi',
     speakerRole: 'Senior Pastor',
     series: 'Thy Kingdom Come',
     topic: 'Faith & Courage',
@@ -95,7 +95,7 @@ export const INITIAL_SERMONS: Sermon[] = [
   {
     id: 'sermon-2',
     title: 'Wholehearted Worship in a Busy City',
-    speaker: 'Pastor Grace Wanjiku',
+    speaker: 'Pastor Docile Bujiriri',
     speakerRole: 'Executive Pastor',
     series: 'Unshakeable',
     topic: 'Worship & Prayer',
@@ -106,7 +106,7 @@ export const INITIAL_SERMONS: Sermon[] = [
     youtubeId: 'YE7VzlLtp-4',
     thumbnail: '/images/africa-youth-137.jpg',
     summary:
-      'Between Nairobi traffic, deadlines, and endless notifications, cultivating a quiet heart can feel impossible. Pastor Grace explores David’s desert psalm and offers practical rhythms to turn everyday moments into wholehearted worship.',
+      'Between Nairobi traffic, deadlines, and endless notifications, cultivating a quiet heart can feel impossible. Pastor Docile explores David’s desert psalm and offers practical rhythms to turn everyday moments into wholehearted worship.',
     keyTakeaways: [
       'Worship is first about delight and attention, not just Sunday songs.',
       'Sabbath rhythms protect the soul from hurry and quiet anxiety.',
@@ -153,7 +153,7 @@ export const INITIAL_SERMONS: Sermon[] = [
   {
     id: 'sermon-4',
     title: 'Sounds of Victory: The Power of Praise',
-    speaker: 'Rev. Samuel Mwangi',
+    speaker: 'Rev. Samuel Mukubi',
     speakerRole: 'Senior Pastor',
     series: 'Unshakeable',
     topic: 'Worship & Prayer',
@@ -182,7 +182,7 @@ export const INITIAL_SERMONS: Sermon[] = [
   {
     id: 'sermon-5',
     title: 'Roots Run Deep: Next-Gen Faith',
-    speaker: 'Pastor Brian Kipchoge',
+    speaker: 'Pastor Andre Imani',
     speakerRole: 'Youth & Young Adults Pastor',
     series: 'City Makers',
     topic: 'Youth & Family',
@@ -193,7 +193,7 @@ export const INITIAL_SERMONS: Sermon[] = [
     youtubeId: 'ysz5S6PUM-U',
     thumbnail: '/images/africa-youth-189.jpg',
     summary:
-      'Young people in Nairobi face immense pressure from culture, social media, and uncertain job markets. Pastor Brian challenges students and young adults to plant their identity beside streams of living water.',
+      'Young people in Nairobi face immense pressure from culture, social media, and uncertain job markets. Pastor Andre challenges students and young adults to plant their identity beside streams of living water.',
     keyTakeaways: [
       'Comparison drains calling; rooted identity produces lasting fruit in every season.',
       'Choose community wisely—who you walk with shapes where you end up.',
@@ -211,7 +211,7 @@ export const INITIAL_SERMONS: Sermon[] = [
   {
     id: 'sermon-6',
     title: 'Healing the Home: Grace Around the Table',
-    speaker: 'Pastor Grace Wanjiku',
+    speaker: 'Pastor Docile Bujiriri',
     speakerRole: 'Executive Pastor',
     series: 'City Makers',
     topic: 'Youth & Family',
@@ -522,7 +522,7 @@ export const MINISTRIES: Ministry[] = [
     tagline: 'Raising bold, rooted leaders for Nairobi & beyond',
     schedule: 'Fridays · 5:30 PM EAT',
     location: 'Westlands Expression Hub',
-    leader: 'Pastor Brian Kipchoge',
+    leader: 'Pastor Andre Imani',
     description:
       'High-energy gatherings, mentorship circles, campus outreach, and creative nights for teens, university students, and young professionals navigating faith and purpose.',
     image: '/images/africa-youth-189.jpg',
@@ -546,7 +546,7 @@ export const MINISTRIES: Ministry[] = [
     tagline: 'Sisterhood anchored in wisdom, prayer & joy',
     schedule: '2nd Saturday · 9:30 AM EAT',
     location: 'Lavington & Kilimani',
-    leader: 'Pastor Grace Wanjiku',
+    leader: 'Pastor Docile Bujiriri',
     description:
       'A nurturing fellowship equipping women across every season through Bible studies, mentorship breakfasts, prayer chains, and entrepreneurial empowerment.',
     image: '/images/jnc-prayer-woman.jpg',
@@ -593,7 +593,7 @@ export const MINISTRIES: Ministry[] = [
 export const LEADERS: Leader[] = [
   {
     id: 'leader-1',
-    name: 'Rev. Samuel Mwangi',
+    name: 'Rev. Samuel Mukubi',
     role: 'Senior Pastor',
     department: 'Vision & Preaching',
     bio: 'Serving Nairobi with passion for Gospel renewal, marketplace discipleship, and building a multi-generational house of prayer.',
@@ -601,7 +601,7 @@ export const LEADERS: Leader[] = [
   },
   {
     id: 'leader-2',
-    name: 'Pastor Grace Wanjiku',
+    name: 'Pastor Docile Bujiriri',
     role: 'First Lady & Executive Pastor',
     department: 'Pastoral Care & Women',
     bio: 'With a heart for healthy homes and leadership development, she oversees pastoral care, counseling, and Women of Grace.',
@@ -625,7 +625,7 @@ export const LEADERS: Leader[] = [
   },
   {
     id: 'leader-5',
-    name: 'Pastor Brian Kipchoge',
+    name: 'Pastor Andre Imani',
     role: 'Youth & Young Adults Pastor',
     department: 'Next Generation',
     bio: 'Committed to helping Nairobi’s students and young creatives discover unshakeable purpose in Christ.',

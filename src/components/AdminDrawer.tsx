@@ -36,7 +36,7 @@ export const AdminDrawer: React.FC = () => {
 
   // Sermon form
   const [sTitle, setSTitle] = useState('');
-  const [sSpeaker, setSSpeaker] = useState('Rev. Samuel Mwangi');
+  const [sSpeaker, setSSpeaker] = useState('Rev. Samuel Mukubi');
   const [sSeries, setSSeries] = useState('Our Banner');
   const [sTopic, setSTopic] = useState('Faith & Courage');
   const [sScripture, setSScripture] = useState('Psalm 23:1–6');
